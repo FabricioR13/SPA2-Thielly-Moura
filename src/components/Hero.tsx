@@ -112,7 +112,7 @@ export function Hero() {
             <Reveal variant="zoom" className="relative">
               <div className="relative mx-auto aspect-[4/5] w-full max-w-[30rem] overflow-hidden rounded-[14rem_14rem_2rem_2rem] border border-cream-300/70 shadow-[0_50px_90px_-40px_rgba(43,54,36,.55)]">
                 <img
-                  src="./foto.jpeg"
+                  src={`${import.meta.env.BASE_URL}foto.jpeg`}
                   alt="Cliente recebendo terapia head spa com massagem craniana"
                   className="h-full w-full object-cover"
                   loading="eager"
